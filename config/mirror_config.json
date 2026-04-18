@@ -1,0 +1,46 @@
+{
+  "schema": "axis_mirror_config_v1",
+  "version": "1.0",
+  "corpus": "puredhamma",
+  "protocol": {
+    "transports": [
+      "https",
+      "http",
+      "file"
+    ],
+    "timeout_s": 30,
+    "retry": 3,
+    "verify_ssl": true,
+    "user_agent": "AXIS-NIDDHI/5.4 MirrorSync/1.0"
+  },
+  "cache": {
+    "enabled": true,
+    "path": "mirror/cache",
+    "max_age_days": 30,
+    "keep_verified_only": true
+  },
+  "verification": {
+    "require_ledger_match": true,
+    "require_seed_hash": true,
+    "run_canon_verify": true,
+    "abort_on_hash_fail": true
+  },
+  "mirrors": [
+    {
+      "id": "primary-placeholder",
+      "name": "Primary Mirror (not yet registered)",
+      "url": "",
+      "active": false,
+      "priority": 1,
+      "note": "Register remote URL here — P6 open item"
+    }
+  ],
+  "local_endpoint": {
+    "enabled": true,
+    "path": "mirror_endpoint",
+    "serve_port": 9090,
+    "note": "Local endpoint built via: axis mirror endpoint"
+  },
+  "last_updated": "2026-03-13T00:00:00Z",
+  "maintainer": "AXIS-NIDDHI"
+}
